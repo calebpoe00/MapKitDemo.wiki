@@ -6,7 +6,7 @@ MapKit is a framework provided by Apple for building location-based apps on iOS 
 
 By following this tutorial, you will create an iOS application that uses MapKit to implement a variety of map functions. The final product will display the user’s current location by zooming in on that location and marking it with a blue marker. The user will then be able to navigate the map and zoom in and out. Another feature is searching for locations to be displayed on the map. If the user searches for a city, the region displayed by the map will be moved to that city’s location. If the user searches for points of interest, such as “gas station”, the map will display all gas stations inside the region that is currently displayed.
 
-![Screenshot](/MapKitDemo/Screenshots/GRScreenshot)
+![Screenshot](Screenshots/GRScreenshot.png)
 
 ## Getting Started
 
